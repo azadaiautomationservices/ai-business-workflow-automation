@@ -1,20 +1,19 @@
-# AI-Powered Business Workflow Automation
+# Business Workflow Automation
 
-**We automate and connect your business workflows in one centralized dashboard.**
+AI-powered automation to connect, integrate and automate your business workflows in one centralized dashboard.
 
-- Connect daily business activities
-- Automate repetitive work
-- Manage data, documents and communications
-- Automate follow-ups and business processes
-- Get AI-assisted actions and solutions
-- Access connected workflows from one dashboard
+### What We Do
 
-### Client-Facing Readiness
-
-Our solutions are designed around your existing business processes — connecting the tools, information and workflows you already use into a more efficient, AI-powered system.
+- Connect daily business activities in one workflow
+- Automate repetitive tasks and processes
+- Integrate data, documents and communications
+- Manage workflows from one centralized dashboard
+- Use AI to assist with business operations and decisions
 
 ### Real-World Application
 
-We have applied AI-powered workflow automation to the market research industry, connecting activities from client requirements and costing through project operations, data collection, quality control, reporting and finance.
+Our automation approach has been applied to the end-to-end market research workflow, including client requirements, proposals, costing, operations, data collection, quality control, reporting and finance.
 
-**One business. One connected workflow. One centralized dashboard.**
+### Our Goal
+
+Make business operations simpler, more connected and more efficient through AI-powered workflow automation.
